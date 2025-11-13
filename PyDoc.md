@@ -24,4 +24,4 @@ Gdy moduł nie jest rozpoznawalny jako aplikacja dostępna w systemie:
 ### Wynik
 
 <img width="805" height="70" alt="image" src="https://github.com/user-attachments/assets/da3264b7-dd7f-4f8e-8434-01494dca4805" />
-<img width="1920" height="700" alt="image" src="https://github.com/user-attachments/assets/069adf65-48e0-4cb0-9383-c89f0d9b2aed" />
+<img width="1400" height="500" alt="image" src="https://github.com/user-attachments/assets/069adf65-48e0-4cb0-9383-c89f0d9b2aed" />
